@@ -36,3 +36,35 @@ The primary objectives of CampusConnect are to:
 
 - **User-Friendly Platform:** Developing a simple and accessible web application that improves the overall experience of managing and participating in university events.
 
+Features & Functionalities
+
+1. Authentication and User Management
+- Registration and login for students and administrators
+- Role-based access control
+- Logout, password reset, profile management
+- Admin only routes
+
+2. Student Features
+- Browse events
+- Event details page
+- Event registration
+- My registration (list of registered events)
+- Cancel registration
+- Search by keyword and filter by category, date, organization
+
+3. Administrator Features
+- Admin dashboard (total events, upcoming events, total registrations, registered users)
+- Event CRUD
+  - Create: title, description, date/time, venue, category, capacity, deadline, organization
+  - Read: list and detail view of all events
+  - Update: edit event information
+  - Delete: remove events (with warning)
+- Registration Management
+  - view registrations per event
+  - view participant details
+  - attendance marking during event
+
+4. Supporting Features
+- Form validation
+- Pop-up message (success and error)
+- Auto closing for event reached full capacity or pass deadline
