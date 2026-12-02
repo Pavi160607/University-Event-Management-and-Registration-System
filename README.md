@@ -1,5 +1,5 @@
-# CampusConnect
-# University-Event-Management-and-Registration-System
+# CampusConnect: University Event Management and Registration System
+
 Group Members
 HUAIDAH DINA 2328508
 RAYAN RAYEES 2418021
