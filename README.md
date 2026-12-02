@@ -1,2 +1,9 @@
+# CampusConnect
 # University-Event-Management-and-Registration-System
-Group Project
+Group Members
+HUAIDAH DINA 2328508
+RAYAN RAYEES 2418021
+MUHAMMAD NABIL ZIHNI BIN OMAR SHUKRI 2518123
+PAVITHRA A/P KUMAR 2519360
+
+
