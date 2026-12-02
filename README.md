@@ -5,10 +5,7 @@ Welcome to the CampusConnect repository! CampusConnect is a web-based university
 👩‍💻 Team Members
 
 HUAIDAH DINA (2328508)
-
 RAYAN RAYEES (2418021)
-
 MUHAMMAD NABIL ZIHNI BIN OMAR SHUKRI (2518123)
-
 PAVITHRA A/P KUMAR (2519360)
 
