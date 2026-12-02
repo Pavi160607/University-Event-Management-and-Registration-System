@@ -1,8 +1,6 @@
 # CampusConnect: University Event Management and Registration System
 
-Welcome to the CampusConnect repository! ## 📌 Introduction
-
-CampusConnect is a web-based University Event Management and Registration System developed to provide a centralized platform for managing university events and student participation. The system aims to simplify the process of sharing event information and registering for university activities through an organized and user-friendly online platform.
+Welcome to the CampusConnect repository!CampusConnect is a web-based University Event Management and Registration System developed to provide a centralized platform for managing university events and student participation. The system aims to simplify the process of sharing event information and registering for university activities through an organized and user-friendly online platform.
 
 University students often receive information about campus events through different communication channels, making it difficult to keep track of upcoming activities, event schedules and registration details. CampusConnect addresses this issue by providing one platform where students can easily browse available events, view important information and register for their preferred activities.
 
