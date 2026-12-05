@@ -68,3 +68,9 @@ Features & Functionalities
 - Form validation
 - Pop-up message (success and error)
 - Auto closing for event reached full capacity or pass deadline
+Entity Relationship Diagram (ERD)
+
+The following diagram illustrates the database tables
+and their relationships in CampusConnect.
+
+![CampusConnect ERD](CampusConnect_ERD.drawio.png)
