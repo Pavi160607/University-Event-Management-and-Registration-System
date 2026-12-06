@@ -161,12 +161,6 @@ Hardware Requirements:
 - Sufficient RAM and storage to run the development environment and database.
 - An internet connection for accessing documentation, GitHub and other development resources.
 
-Infrastructure and Limitations:
-
-- The application will initially be developed and tested in a local development environment. The system can be accessed through a web browser using the configured local server.
-- If the university does not provide a dedicated hosting server or database environment, the group will use local development tools such as XAMPP and MySQL for development and testing. GitHub will be used to store and manage the project's source code.
-- This approach allows the group to develop and demonstrate the application without requiring additional hosting infrastructure during the initial development stage.
-
 ## 1.5 CONSTRAINTS
 
 Several constraints may affect the development of CampusConnect.
