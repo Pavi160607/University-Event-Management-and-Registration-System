@@ -25,7 +25,7 @@ CampusConnect will be developed using the Laravel framework with the Model-View-
 
 
 
-## Project Objectives
+## 🚀 Project Objectives
 
 The primary objectives of CampusConnect are to:
 
