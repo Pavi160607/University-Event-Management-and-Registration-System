@@ -91,55 +91,37 @@ The proposed application will consist of the following main modules:
 
 1. Authentication and User Management
 
-Students and administrators can register and log in.
-
-The system provides role-based access control.
-
-Users can log out, reset passwords and manage their profiles.
-
-Administrator-only routes will be restricted to authorized administrators.
+- Students and administrators can register and log in.
+- The system provides role-based access control.
+- Users can log out, reset passwords and manage their profiles.
+- Administrator-only routes will be restricted to authorized administrators.
 
 2. Student Module
 
-Students can browse available university events.
-
-Students can view event details, including title, description, date, time, venue and organization.
-
-Students can search for events using keywords.
-
-Students can filter events by category, date and organization.
-
-Students can register for available events.
-
-Students can view their registered events through the My Registrations page.
-
-Students can cancel their event registrations.
+- Students can browse available university events.
+- Students can view event details, including title, description, date, time, venue and organization.
+- Students can search for events using keywords.
+- Students can filter events by category, date and organization.
+- Students can register for available events.
+- Students can view their registered events through the My Registrations page.
+- Students can cancel their event registrations.
 
 3. Administrator Module
 
-Administrators can access a dashboard displaying total events, upcoming events, total registrations and registered users.
-
-Administrators can create new events.
-
-Administrators can view existing event information.
-
-Administrators can update event details.
-
-Administrators can delete events with a confirmation warning.
-
-Administrators can view registrations for each event.
-
-Administrators can view participant details.
-
-Administrators can mark participant attendance during events.
+- Administrators can access a dashboard displaying total events, upcoming events, total registrations and registered users.
+- Administrators can create new events.
+- Administrators can view existing event information.
+- Administrators can update event details.
+- Administrators can delete events with a confirmation warning.
+- Administrators can view registrations for each event.
+- Administrators can view participant details.
+- Administrators can mark participant attendance during events.
 
 4. Supporting Functionalities
 
-Form validation to ensure users provide valid information.
-
-Success and error pop-up messages to provide feedback after user actions.
-
-Automatic registration closure when an event reaches its maximum capacity or passes its registration deadline.
+- Form validation to ensure users provide valid information.
+- Success and error pop-up messages to provide feedback after user actions.
+- Automatic registration closure when an event reaches its maximum capacity or passes its registration deadline.
 
 5. Database Management
 
