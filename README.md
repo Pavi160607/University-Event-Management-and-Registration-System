@@ -85,7 +85,7 @@ User-Friendly Experience: To provide a simple and organized web application with
 
 The scope of CampusConnect covers the development of a web-based University Event Management and Registration System using the Laravel framework. The application will focus on event management, student registration, administrator management and attendance recording.
 
-1.4.1 Scope
+## 1.4.1 Scope
 
 The proposed application will consist of the following main modules:
 
