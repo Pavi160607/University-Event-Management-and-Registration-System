@@ -40,29 +40,17 @@ CampusConnect will serve as an online platform accessible through web browsers. 
 
 The following are the main problems identified in the current university event management and registration processes:
 
-1. Scattered Event Information
+1. Scattered Event Information: Information about university events is distributed across different communication platforms. Students may find it difficult to locate event announcements, schedules, venues and registration details in one place.
 
-- Information about university events is distributed across different communication platforms. Students may find it difficult to locate event announcements, schedules, venues and registration details in one place.
+2. Inconvenient Registration Process: Students may need to follow different registration instructions or methods depending on the event organizer. This can make the registration process less convenient and difficult to manage.
 
-2. Inconvenient Registration Process
+3. Difficulty in Managing Event Information: Administrators may face difficulties when creating, updating and maintaining information for multiple university events, especially when using separate documents or manual methods.
 
-- Students may need to follow different registration instructions or methods depending on the event organizer. This can make the registration process less convenient and difficult to manage.
+4. Inefficient Registration Monitoring: Keeping track of registered participants and their details manually can be time-consuming. Administrators may also experience difficulties when checking the total number of registrations for each event.
 
-3. Difficulty in Managing Event Information
+5. Limited Registration Capacity Control: Without an organized registration management system, it may be difficult to monitor event capacity and registration deadlines consistently. This can result in registrations exceeding the available capacity or continuing after the registration period has ended.
 
-- Administrators may face difficulties when creating, updating and maintaining information for multiple university events, especially when using separate documents or manual methods.
-
-4. Inefficient Registration Monitoring
-
-- Keeping track of registered participants and their details manually can be time-consuming. Administrators may also experience difficulties when checking the total number of registrations for each event.
-
-5. Limited Registration Capacity Control
-
-- Without an organized registration management system, it may be difficult to monitor event capacity and registration deadlines consistently. This can result in registrations exceeding the available capacity or continuing after the registration period has ended.
-
-6. Attendance Management Difficulties
-
-- Recording and checking participant attendance manually can make it difficult for administrators to maintain accurate attendance records after event registration.
+6. Attendance Management Difficulties: Recording and checking participant attendance manually can make it difficult for administrators to maintain accurate attendance records after event registration.
 
 
 ## 1.3 PROJECT OBJECTIVES
