@@ -156,6 +156,17 @@ CampusConnect will be developed as a web-based application using the Laravel fra
 
 The proposed development technologies and requirements are:
 
+- Application Type : Web Application
+- Programming Language : PHP
+- Framework : Laravel
+- Architecture : Model-View-Controller (MVC)
+- Frontend : HTML, CSS and JavaScript
+- Template Engine : Laravel Blade
+- Database : MySQL
+- Development Environment : Visual Studio Code
+- Local Server : XAMPP or Laravel development server
+- Web Browser : Google Chrome
+
 Hardware Requirements:
 
 - A computer or laptop for development and testing.
@@ -200,41 +211,28 @@ CampusConnect is expected to provide benefits to students and administrators by 
 
 1. Benefits to Students
 
-Students can access information about university events through one centralized platform.
-
-Students can easily search and filter events according to their interests and preferences.
-
-Online registration makes it more convenient for students to participate in university activities.
-
-Students can view their registered events and manage their registrations.
-
-Students can reduce the possibility of missing important event information and registration deadlines.
+- Students can access information about university events through one centralized platform.
+- Students can easily search and filter events according to their interests and preferences.
+- Online registration makes it more convenient for students to participate in university activities.
+- Students can view their registered events and manage their registrations.
+- Students can reduce the possibility of missing important event information and registration deadlines.
 
 2. Benefits to Administrators
 
-Administrators can manage event information through one organized system.
-
-Event creation, updating and deletion can be performed more efficiently.
-
-Administrators can monitor registration numbers and participant details.
-
-The dashboard provides an overview of event statistics.
-
-Attendance records can be managed through the application.
-
-Automatic registration closure helps control event capacity and registration deadlines.
+- Administrators can manage event information through one organized system.
+- Event creation, updating and deletion can be performed more efficiently.
+- Administrators can monitor registration numbers and participant details.
+- The dashboard provides an overview of event statistics.
+- Attendance records can be managed through the application.
+- Automatic registration closure helps control event capacity and registration deadlines.
 
 3. Benefits to the University
 
-Provides a more organized approach to university event management.
-
-Improves the accessibility of event information for students.
-
-Supports better coordination between event organizers and participants.
-
-Encourages greater student awareness and participation in university activities.
-
-Provides a centralized system for managing event and registration information.
+- Provides a more organized approach to university event management.
+- Improves the accessibility of event information for students.
+- Supports better coordination between event organizers and participants.
+- Encourages greater student awareness and participation in university activities.
+- Provides a centralized system for managing event and registration information.
 
 Overall, CampusConnect is expected to improve the university event management process by reducing dependence on scattered communication channels and manual administrative tasks.
 
