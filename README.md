@@ -11,7 +11,7 @@ MUHAMMAD NABIL ZIHNI BIN OMAR SHUKRI (2518123)
 PAVITHRA A/P KUMAR (2519360)
 
 
-## 📌 Introduction
+## 1.1 Introduction
 
 Welcome to the CampusConnect repository! CampusConnect is a web-based University Event Management and Registration System developed to provide a centralized platform for managing university events and student participation. The system aims to simplify event management and make the process of discovering and registering for university activities more convenient through an organized and user-friendly online platform.
 
@@ -23,9 +23,49 @@ In addition, CampusConnect includes supporting functionalities such as form vali
 
 CampusConnect will be developed using the Laravel framework with the Model-View-Controller (MVC) architecture. It will also implement CRUD (Create, Read, Update and Delete) operations to support event management and database interactions.
 
+## 1.2 PROBLEM DESCRIPTION
+
+## 1.2.1 Background of the Problem
+University students are frequently involved in various campus activities organized by university departments, student associations and other organizations. These activities include seminars, workshops, competitions, talks and other educational programmes. Students need access to accurate event information to decide which activities they want to participate in and to complete their registrations on time.
+
+Currently, information about university events may be shared through different communication channels, such as WhatsApp groups, social media platforms, posters and announcements. Although these channels help distribute information, students may find it difficult to locate previous announcements, identify upcoming events and keep track of different registration deadlines.
+
+From the administrators' perspective, managing event information and student registrations manually can also become challenging, particularly when handling multiple events and large numbers of participants. Administrators may need to manage registration lists, check participant information and record attendance separately.
+
+These processes can lead to difficulties in organizing event information, monitoring registrations and maintaining accurate records. Therefore, a centralized web-based system is proposed to improve the management of university events and provide a more convenient registration process for students.
+
+CampusConnect will serve as an online platform accessible through web browsers. It will allow students and administrators to perform their respective activities through a single system, reducing dependence on scattered information sources and manual registration processes.
+
+## 1.2.2 Problem Statement
+
+The following are the main problems identified in the current university event management and registration processes:
+
+1. Scattered Event Information
+
+Information about university events is distributed across different communication platforms. Students may find it difficult to locate event announcements, schedules, venues and registration details in one place.
+
+2. Inconvenient Registration Process
+
+Students may need to follow different registration instructions or methods depending on the event organizer. This can make the registration process less convenient and difficult to manage.
+
+3. Difficulty in Managing Event Information
+
+Administrators may face difficulties when creating, updating and maintaining information for multiple university events, especially when using separate documents or manual methods.
+
+4. Inefficient Registration Monitoring
+
+Keeping track of registered participants and their details manually can be time-consuming. Administrators may also experience difficulties when checking the total number of registrations for each event.
+
+5. Limited Registration Capacity Control
+
+Without an organized registration management system, it may be difficult to monitor event capacity and registration deadlines consistently. This can result in registrations exceeding the available capacity or continuing after the registration period has ended.
+
+6. Attendance Management Difficulties
+
+Recording and checking participant attendance manually can make it difficult for administrators to maintain accurate attendance records after event registration.
 
 
-## 🚀 Project Objectives
+## 1.3 PROJECT OBJECTIVES
 
 The primary objectives of CampusConnect are to:
 
@@ -41,7 +81,201 @@ Improved Registration Control: To prevent registrations from exceeding event cap
 
 User-Friendly Experience: To provide a simple and organized web application with form validation and success or error notifications to improve the overall user experience.
 
-## 📌 Features & Functionalities
+## 1.4 PROJECT SCOPE
+
+The scope of CampusConnect covers the development of a web-based University Event Management and Registration System using the Laravel framework. The application will focus on event management, student registration, administrator management and attendance recording.
+
+1.4.1 Scope
+
+The proposed application will consist of the following main modules:
+
+1. Authentication and User Management
+
+Students and administrators can register and log in.
+
+The system provides role-based access control.
+
+Users can log out, reset passwords and manage their profiles.
+
+Administrator-only routes will be restricted to authorized administrators.
+
+2. Student Module
+
+Students can browse available university events.
+
+Students can view event details, including title, description, date, time, venue and organization.
+
+Students can search for events using keywords.
+
+Students can filter events by category, date and organization.
+
+Students can register for available events.
+
+Students can view their registered events through the My Registrations page.
+
+Students can cancel their event registrations.
+
+3. Administrator Module
+
+Administrators can access a dashboard displaying total events, upcoming events, total registrations and registered users.
+
+Administrators can create new events.
+
+Administrators can view existing event information.
+
+Administrators can update event details.
+
+Administrators can delete events with a confirmation warning.
+
+Administrators can view registrations for each event.
+
+Administrators can view participant details.
+
+Administrators can mark participant attendance during events.
+
+4. Supporting Functionalities
+
+Form validation to ensure users provide valid information.
+
+Success and error pop-up messages to provide feedback after user actions.
+
+Automatic registration closure when an event reaches its maximum capacity or passes its registration deadline.
+
+5. Database Management
+
+The system will use five main database tables:
+
+## 1.4.2 Targeted User
+
+CampusConnect is designed mainly for two categories of users within the university environment.
+
+1. Students
+
+University students who want to discover and participate in campus activities.
+
+Students who need a convenient platform to access event information and register for activities.
+
+Students who want to manage and keep track of their registered events.
+
+2. Administrators
+
+Authorized university staff or appointed event administrators.
+
+Individuals responsible for organizing and managing university events.
+
+Administrators who need to monitor registrations, manage event information and record participant attendance.
+
+The system is intended for university students and authorized administrators who have access to an internet-connected device and a web browser.
+
+## 1.4.3 Specific Platform
+
+CampusConnect will be developed as a web-based application using the Laravel framework. The application will follow the Model-View-Controller (MVC) architecture to organize the system's structure and functionality.
+
+The proposed development technologies and requirements are:
+
+Hardware Requirements:
+
+A computer or laptop for development and testing.
+
+Sufficient RAM and storage to run the development environment and database.
+
+An internet connection for accessing documentation, GitHub and other development resources.
+
+Infrastructure and Limitations:
+
+The application will initially be developed and tested in a local development environment. The system can be accessed through a web browser using the configured local server.
+
+If the university does not provide a dedicated hosting server or database environment, the group will use local development tools such as XAMPP and MySQL for development and testing. GitHub will be used to store and manage the project's source code.
+
+This approach allows the group to develop and demonstrate the application without requiring additional hosting infrastructure during the initial development stage.
+
+## 1.5 CONSTRAINTS
+
+Several constraints may affect the development of CampusConnect.
+
+1. Time Limitations
+
+The project must be completed within the time allocated for the course. The group needs to manage time effectively to complete the proposal, system development, testing and documentation before the submission deadline.
+
+2. Technical Knowledge
+
+Group members may have different levels of experience with Laravel, PHP, database management and MVC architecture. Additional learning and practice may be required to understand and implement the system correctly.
+
+3. System Development Complexity
+
+Integrating authentication, event management, registration, database relationships and attendance functions may require additional effort to ensure that all components work together correctly.
+
+4. Testing and Error Handling
+
+The system must be tested to identify errors involving user authentication, event registration, database operations and role-based access. Limited development time may affect the amount of testing that can be performed.
+
+5. Group Coordination
+
+As the project involves four group members, proper communication and task distribution are important. Differences in schedules and individual progress may affect the integration of different system modules.
+
+6. Infrastructure Limitations
+
+The development and testing process may depend on the availability of suitable computers, development software and internet access. The group will use available local development tools and GitHub to manage these limitations.
+
+## 1.6 PROJECT STAGES
+
+The development of CampusConnect will be divided into several stages to ensure that the project is completed in an organized manner.
+
+## 1.7 SIGNIFICANCE OF THE PROJECT
+
+CampusConnect is expected to provide benefits to students and administrators by improving the accessibility and management of university events.
+
+1. Benefits to Students
+
+Students can access information about university events through one centralized platform.
+
+Students can easily search and filter events according to their interests and preferences.
+
+Online registration makes it more convenient for students to participate in university activities.
+
+Students can view their registered events and manage their registrations.
+
+Students can reduce the possibility of missing important event information and registration deadlines.
+
+2. Benefits to Administrators
+
+Administrators can manage event information through one organized system.
+
+Event creation, updating and deletion can be performed more efficiently.
+
+Administrators can monitor registration numbers and participant details.
+
+The dashboard provides an overview of event statistics.
+
+Attendance records can be managed through the application.
+
+Automatic registration closure helps control event capacity and registration deadlines.
+
+3. Benefits to the University
+
+Provides a more organized approach to university event management.
+
+Improves the accessibility of event information for students.
+
+Supports better coordination between event organizers and participants.
+
+Encourages greater student awareness and participation in university activities.
+
+Provides a centralized system for managing event and registration information.
+
+Overall, CampusConnect is expected to improve the university event management process by reducing dependence on scattered communication channels and manual administrative tasks.
+
+## 1.8 SUMMARY
+
+In conclusion, CampusConnect is proposed as a web-based University Event Management and Registration System to address challenges in managing university events and student registrations.
+
+The proposed application will provide a centralized platform for students to discover events, access event information and register for activities online. It will also provide administrators with functions to manage events, monitor registrations, view event statistics and record participant attendance.
+
+By implementing Laravel MVC architecture, CRUD operations and database relationships, CampusConnect aims to provide an organized, accessible and user-friendly system for both students and administrators.
+
+The development of this application is expected to improve the efficiency of university event management, simplify the registration process and support better organization of campus activities.
+
+##  Features & Functionalities
 
 1. Authentication and User Management
 - Registration and login for students and administrators
