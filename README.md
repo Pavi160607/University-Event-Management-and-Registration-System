@@ -75,3 +75,106 @@ The following diagram illustrates the database tables
 and their relationships in CampusConnect.
 
 ![CampusConnect ERD](CampusConnect_ERD.drawio.png)
+
+## Sequence Diagram
+
+The following sequence diagram shows the main interactions in CampusConnect: login, event registration, registration cancellation, event creation and attendance marking.
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor S as Student
+    actor A as Administrator
+    participant V as Views (Blade)
+    participant C as Controllers
+    participant M as Models (Eloquent)
+    participant DB as Database
+
+    Note over S,DB: 1. Login (students and administrators)
+    S->>V: Enter email and password
+    V->>C: Submit login form
+    C->>M: Find user by email
+    M->>DB: SELECT from users
+    DB-->>M: User record (with role)
+    M-->>C: User data
+    alt Credentials valid
+        C-->>V: Redirect based on role
+        V-->>S: Show student pages
+    else Credentials invalid
+        C-->>V: Error message
+        V-->>S: Show login error
+    end
+
+    Note over S,DB: 2. Student browses and registers for an event
+    S->>V: Search or filter events
+    V->>C: Request event list
+    C->>M: Get events with category
+    M->>DB: SELECT from events and categories
+    DB-->>M: Event records
+    M-->>C: Events
+    C-->>V: Event list
+    V-->>S: Display events
+
+    S->>V: Click Register on an event
+    V->>C: Submit registration
+    C->>M: Check event status, deadline and capacity
+    M->>DB: SELECT event and COUNT registrations
+    DB-->>M: Event data and registration count
+    M-->>C: Result
+    alt Open, before deadline and not full
+        C->>M: Create registration
+        M->>DB: INSERT into registrations (user_id, event_id, status, registered_at)
+        DB-->>M: Saved
+        C-->>V: Success message
+        V-->>S: Show My Registrations
+    else Full, closed, deadline passed or already registered
+        C-->>V: Error message
+        V-->>S: Show error pop-up
+    end
+
+    Note over S,DB: 3. Student cancels registration
+    S->>V: Click Cancel on a registration
+    V->>C: Submit cancellation
+    C->>M: Update registration status
+    M->>DB: UPDATE registrations
+    DB-->>M: Updated
+    C-->>V: Success message
+    V-->>S: Registration cancelled
+
+    Note over A,DB: 4. Administrator creates an event
+    A->>V: Open create event form
+    V->>C: Request form
+    C->>M: Get categories
+    M->>DB: SELECT from categories
+    DB-->>M: Category list
+    C-->>V: Form with categories
+    A->>V: Fill in and submit event details
+    V->>C: Submit event form
+    C->>C: Validate input
+    alt Input valid
+        C->>M: Create event (created_by = admin)
+        M->>DB: INSERT into events
+        DB-->>M: Saved
+        C-->>V: Success message
+        V-->>A: Show event list
+    else Input invalid
+        C-->>V: Validation errors
+        V-->>A: Show form errors
+    end
+
+    Note over A,DB: 5. Administrator marks attendance
+    A->>V: Open registrations of an event
+    V->>C: Request registrations
+    C->>M: Get registrations with users
+    M->>DB: SELECT from registrations and users
+    DB-->>M: Participant list
+    C-->>V: Participant list
+    V-->>A: Display participants
+    A->>V: Mark participant as present
+    V->>C: Submit attendance
+    C->>M: Save attendance
+    M->>DB: INSERT into attendances (registration_id, status, marked_by, marked_at)
+    DB-->>M: Saved
+    C-->>V: Success message
+    V-->>A: Attendance updated
+```
