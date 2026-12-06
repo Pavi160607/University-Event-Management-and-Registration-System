@@ -408,3 +408,8 @@ sequenceDiagram
 5. Mermaid. (n.d.). *Sequence diagrams*. https://mermaid.js.org/syntax/sequenceDiagram.html
 
 6. GitHub. (n.d.). *Basic writing and formatting syntax*. https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+7. Laravel. (n.d.). Routing. https://laravel.com/docs/12.x/routing
+8. Laravel. (n.d.). Controllers. https://laravel.com/docs/12.x/controllers
+9. Laravel. (n.d.). Blade templates. https://laravel.com/docs/12.x/blade
+10. Laravel. (n.d.). Database: Migrations. https://laravel.com/docs/12.x/migrations
+11. Mermaid. (n.d.). Gantt diagrams. https://mermaid.js.org/syntax/gantt.html
