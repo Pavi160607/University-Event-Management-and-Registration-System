@@ -192,6 +192,26 @@ Several constraints may affect the development of CampusConnect.
 ## 1.6 PROJECT STAGES
 
 The development of CampusConnect will be divided into several stages to ensure that the project is completed in an organized manner.
+The major milestones of CampusConnect and their target dates are shown in the table and Gantt chart below.
+
+| No | Milestone | Description | Target Date |
+|----|-----------|-------------|-------------|
+| 1 | Proposal Submission | Submit the README.md proposal URL through iTaleem | 11 Dec 2026 |
+| 2 | Coding and Development | Routes, controllers, views, models, user authentication, media, design and navigation | 12 Dec 2026 – 5 Jan 2027 |
+| 3 | Final Report | Update the README.md so that it reflects the final project demo | 12 Dec 2026 – 5 Jan 2027 |
+| 4 | Presentation and Demo | 15-minute group presentation with Q&A | 6 Jan 2027 |
+
+```mermaid
+gantt
+    title CampusConnect Project Timeline
+    dateFormat YYYY-MM-DD
+    section Part 1
+    Proposal submission           :milestone, m1, 2026-12-06, 0d
+    section Part 2
+    Coding and development        :c1, 2026-12-07, 2027-01-05
+    Final report (README update)  :c2, 2026-12-07, 2027-01-05
+    Presentation and demo         :milestone, m2, 2027-01-06, 0d
+```
 
 ## 1.7 SIGNIFICANCE OF THE PROJECT
 
