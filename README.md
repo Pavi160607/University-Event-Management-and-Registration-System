@@ -159,9 +159,7 @@ The proposed development technologies and requirements are:
 Hardware Requirements:
 
 - A computer or laptop for development and testing.
-
 - Sufficient RAM and storage to run the development environment and database.
-
 - An internet connection for accessing documentation, GitHub and other development resources.
 
 Infrastructure and Limitations:
