@@ -194,10 +194,10 @@ The major milestones of CampusConnect and their target dates are shown in the ta
 
 | No | Milestone | Description | Target Date |
 |----|-----------|-------------|-------------|
-| 1 | Proposal Submission | Submit the README.md proposal URL through iTaleem | 06 Dec 2026 |
-| 2 | Coding and Development | Routes, controllers, views, models, user authentication, media, design and navigation | 07 Dec 2026 – 05 Jan 2027 |
-| 3 | Final Report | Update the README.md so that it reflects the final project demo | 07 Dec 2026 – 05 Jan 2027 |
-| 4 | Presentation and Demo | 15-minute group presentation with Q&A | 06 Jan 2027 |
+| 1 | Proposal Submission | Submit the README.md proposal URL through iTaleem | 6 Dec 2026 |
+| 2 | Coding and Development | Routes, controllers, views, models, user authentication, media, design and navigation | 7 Dec 2026 – 5 Jan 2027 |
+| 3 | Final Report | Update the README.md so that it reflects the final project demo | 7 Dec 2026 – 5 Jan 2027 |
+| 4 | Presentation and Demo | 15-minute group presentation with Q&A | 6 Jan 2027 |
 
 ```mermaid
 gantt
@@ -209,6 +209,7 @@ gantt
     Coding and development        :c1, 2026-12-07, 2027-01-05
     Final report (README update)  :c2, 2026-12-07, 2027-01-05
     Presentation and demo         :milestone, m2, 2027-01-06, 0d
+```
 ## 1.7 SIGNIFICANCE OF THE PROJECT
 
 CampusConnect is expected to provide benefits to students and administrators by improving the accessibility and management of university events.
