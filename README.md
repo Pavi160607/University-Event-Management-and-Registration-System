@@ -183,3 +183,18 @@ sequenceDiagram
     C-->>V: Success message
     V-->>A: Attendance updated
 ```
+## Refferences
+
+## 📚 References
+
+1. Laravel. (n.d.). *Laravel documentation*. https://laravel.com/docs
+
+2. Laravel. (n.d.). *Authentication*. https://laravel.com/docs/12.x/authentication
+
+3. Laravel. (n.d.). *Eloquent: Relationships*. https://laravel.com/docs/12.x/eloquent-relationships
+
+4. Laravel. (n.d.). *Validation*. https://laravel.com/docs/12.x/validation
+
+5. Mermaid. (n.d.). *Sequence diagrams*. https://mermaid.js.org/syntax/sequenceDiagram.html
+
+6. GitHub. (n.d.). *Basic writing and formatting syntax*. https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
