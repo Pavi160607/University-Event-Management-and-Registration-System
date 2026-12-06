@@ -74,7 +74,7 @@ User-Friendly Experience: To provide a simple and organized web application with
 - Pop-up message (success and error)
 - Auto closing for event reached full capacity or pass deadline
 
-Entity Relationship Diagram (ERD)
+## Entity Relationship Diagram (ERD)
 
 The following diagram illustrates the database tables
 and their relationships in CampusConnect.
