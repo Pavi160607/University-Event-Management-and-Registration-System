@@ -10,7 +10,6 @@ MUHAMMAD NABIL ZIHNI BIN OMAR SHUKRI (2518123)
 
 PAVITHRA A/P KUMAR (2519360)
 
-📌 Introduction
 
 ## 📌 Introduction
 
@@ -26,7 +25,7 @@ CampusConnect will be developed using the Laravel framework with the Model-View-
 
 
 
-🚀 Project Objectives
+## Project Objectives
 
 The primary objectives of CampusConnect are to:
 
@@ -42,7 +41,7 @@ Improved Registration Control: To prevent registrations from exceeding event cap
 
 User-Friendly Experience: To provide a simple and organized web application with form validation and success or error notifications to improve the overall user experience.
 
-Features & Functionalities
+## 📌 Features & Functionalities
 
 1. Authentication and User Management
 - Registration and login for students and administrators
