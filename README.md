@@ -184,26 +184,47 @@ Several constraints may affect the development of CampusConnect.
 - The development and testing process may depend on the availability of suitable computers, development software and internet access. The group will use available local development tools and GitHub to manage these limitations.
 
 ## 1.6 PROJECT STAGES
+
 The major milestones of CampusConnect and their target dates are shown in the table and Gantt chart below.
 
-| No | Milestone | Description | Target Date |
-|----|-----------|-------------|-------------|
-| 1 | Proposal Submission | Submit the README.md proposal URL through iTaleem | 6 Dec 2026 |
-| 2 | Coding and Development | Routes, controllers, views, models, user authentication, media, design and navigation | 7 Dec 2026 – 5 Jan 2027 |
-| 3 | Final Report | Update the README.md so that it reflects the final project demo | 7 Dec 2026 – 5 Jan 2027 |
-| 4 | Presentation and Demo | 15-minute group presentation with Q&A | 6 Jan 2027 |
+| Project Activities | Start Date | End Date | Duration (days) |
+|--------------------|------------|----------|-----------------|
+| Project Planning | 1 Dec 2026 | 3 Dec 2026 | 3 |
+| Proposal Writing & Review | 2 Dec 2026 | 6 Dec 2026 | 5 |
+| ERD, Sequence Diagram & Mock-up | 3 Dec 2026 | 6 Dec 2026 | 4 |
+| Laravel Environment Setup | 7 Dec 2026 | 9 Dec 2026 | 3 |
+| Authentication & User Management | 10 Dec 2026 | 14 Dec 2026 | 5 |
+| Event Management (CRUD) | 15 Dec 2026 | 20 Dec 2026 | 6 |
+| Student Registration & Event Search | 21 Dec 2026 | 26 Dec 2026 | 6 |
+| Admin Dashboard & Attendance | 27 Dec 2026 | 31 Dec 2026 | 5 |
+| System Integration | 1 Jan 2027 | 2 Jan 2027 | 2 |
+| Testing & Bug Fixing | 2 Jan 2027 | 4 Jan 2027 | 3 |
+| Final Report & README Update | 1 Jan 2027 | 7 Jan 2027 | 7 |
+| Final Demonstration | 4 Jan 2027 | 8 Jan 2027 | 5 |
+| Final Project Submission | 8 Jan 2027 | 8 Jan 2027 | 1 |
 
 ```mermaid
 gantt
-    title CampusConnect Project Timeline
+    title CampusConnect Project Gantt Chart (1 December 2026 - 8 January 2027)
     dateFormat YYYY-MM-DD
-    section Part 1
-    Proposal submission           :milestone, m1, 2026-12-06, 0d
-    section Part 2
-    Coding and development        :c1, 2026-12-07, 2027-01-05
-    Final report (README update)  :c2, 2026-12-07, 2027-01-05
-    Presentation and demo         :milestone, m2, 2027-01-06, 0d
+    axisFormat %d %b
+    tickInterval 3day
+
+    Project planning & requirements        :2026-12-01, 3d
+    Proposal writing & review              :2026-12-02, 5d
+    ERD, sequence diagram & mock-up        :2026-12-03, 4d
+    Laravel / database environment setup   :2026-12-07, 3d
+    Authentication & user management       :2026-12-10, 5d
+    Event management (CRUD)                :2026-12-15, 6d
+    Student registration & event search    :2026-12-21, 6d
+    Admin dashboard & attendance           :2026-12-27, 5d
+    System integration                     :2027-01-01, 2d
+    Testing & bug fixing                   :2027-01-02, 3d
+    Final report & README update           :2027-01-01, 7d
+    Final demonstration window             :2027-01-04, 5d
+    Final project submission               :2027-01-08, 1d
 ```
+
 ## 1.7 SIGNIFICANCE OF THE PROJECT
 
 CampusConnect is expected to provide benefits to students and administrators by improving the accessibility and management of university events.
