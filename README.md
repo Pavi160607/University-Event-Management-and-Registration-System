@@ -139,21 +139,16 @@ CampusConnect is designed mainly for two categories of users within the universi
 
 1. Students
 
-University students who want to discover and participate in campus activities.
-
-Students who need a convenient platform to access event information and register for activities.
-
-Students who want to manage and keep track of their registered events.
+- University students who want to discover and participate in campus activities.
+- Students who need a convenient platform to access event information and register for activities.
+- Students who want to manage and keep track of their registered events.
 
 2. Administrators
 
-Authorized university staff or appointed event administrators.
-
-Individuals responsible for organizing and managing university events.
-
-Administrators who need to monitor registrations, manage event information and record participant attendance.
-
-The system is intended for university students and authorized administrators who have access to an internet-connected device and a web browser.
+- Authorized university staff or appointed event administrators.
+- Individuals responsible for organizing and managing university events.
+- Administrators who need to monitor registrations, manage event information and record participant attendance.
+- The system is intended for university students and authorized administrators who have access to an internet-connected device and a web browser.
 
 ## 1.4.3 Specific Platform
 
@@ -163,19 +158,17 @@ The proposed development technologies and requirements are:
 
 Hardware Requirements:
 
-A computer or laptop for development and testing.
+- A computer or laptop for development and testing.
 
-Sufficient RAM and storage to run the development environment and database.
+- Sufficient RAM and storage to run the development environment and database.
 
-An internet connection for accessing documentation, GitHub and other development resources.
+- An internet connection for accessing documentation, GitHub and other development resources.
 
 Infrastructure and Limitations:
 
-The application will initially be developed and tested in a local development environment. The system can be accessed through a web browser using the configured local server.
-
-If the university does not provide a dedicated hosting server or database environment, the group will use local development tools such as XAMPP and MySQL for development and testing. GitHub will be used to store and manage the project's source code.
-
-This approach allows the group to develop and demonstrate the application without requiring additional hosting infrastructure during the initial development stage.
+- The application will initially be developed and tested in a local development environment. The system can be accessed through a web browser using the configured local server.
+- If the university does not provide a dedicated hosting server or database environment, the group will use local development tools such as XAMPP and MySQL for development and testing. GitHub will be used to store and manage the project's source code.
+- This approach allows the group to develop and demonstrate the application without requiring additional hosting infrastructure during the initial development stage.
 
 ## 1.5 CONSTRAINTS
 
