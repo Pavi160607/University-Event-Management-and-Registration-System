@@ -12,13 +12,17 @@ PAVITHRA A/P KUMAR (2519360)
 
 📌 Introduction
 
-Welcome to the CampusConnect repository!CampusConnect is a web-based University Event Management and Registration System developed to provide a centralized platform for managing university events and student participation. The system aims to simplify the process of sharing event information and registering for university activities through an organized and user-friendly online platform.
+## 📌 Introduction
 
-University students often receive information about campus events through different communication channels, making it difficult to keep track of upcoming activities, event schedules and registration details. CampusConnect addresses this issue by providing one platform where students can easily browse available events, view important information and register for their preferred activities.
+Welcome to the CampusConnect repository! CampusConnect is a web-based University Event Management and Registration System developed to provide a centralized platform for managing university events and student participation. The system aims to simplify event management and make the process of discovering and registering for university activities more convenient through an organized and user-friendly online platform.
 
-The system is designed for two main types of users: students and administrators. Students can explore upcoming events, access event details and manage their registrations, while administrators can create, update and manage event information as well as monitor student registrations.
+University students often receive information about campus events through different communication channels, making it difficult to keep track of upcoming activities, event schedules and registration deadlines. CampusConnect addresses this issue by providing a single platform where students can browse available events, view event details, search and filter events based on keywords, categories, dates and organizations, and register for their preferred activities.
 
-CampusConnect will be developed using the Laravel framework with the Model-View-Controller (MVC) architecture. It will also implement CRUD (Create, Read, Update and Delete) operations to support efficient event and registration management.
+The system is designed for two main types of users: students and administrators. Students can explore upcoming events, register for activities, view their registrations and cancel registrations when necessary. Meanwhile, administrators can manage event information, monitor student registrations, view event statistics and record participant attendance.
+
+In addition, CampusConnect includes supporting functionalities such as form validation, success and error notifications, and automatic registration closure when an event reaches its maximum capacity or passes its registration deadline. These features help ensure a more organized and efficient registration process.
+
+CampusConnect will be developed using the Laravel framework with the Model-View-Controller (MVC) architecture. It will also implement CRUD (Create, Read, Update and Delete) operations to support event management and database interactions.
 
 
 
