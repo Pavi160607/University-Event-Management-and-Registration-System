@@ -173,28 +173,22 @@ Infrastructure and Limitations:
 Several constraints may affect the development of CampusConnect.
 
 1. Time Limitations
-
-The project must be completed within the time allocated for the course. The group needs to manage time effectively to complete the proposal, system development, testing and documentation before the submission deadline.
+- The project must be completed within the time allocated for the course. The group needs to manage time effectively to complete the proposal, system development, testing and documentation before the submission deadline.
 
 2. Technical Knowledge
-
-Group members may have different levels of experience with Laravel, PHP, database management and MVC architecture. Additional learning and practice may be required to understand and implement the system correctly.
+- Group members may have different levels of experience with Laravel, PHP, database management and MVC architecture. Additional learning and practice may be required to understand and implement the system correctly.
 
 3. System Development Complexity
-
-Integrating authentication, event management, registration, database relationships and attendance functions may require additional effort to ensure that all components work together correctly.
+- Integrating authentication, event management, registration, database relationships and attendance functions may require additional effort to ensure that all components work together correctly.
 
 4. Testing and Error Handling
-
-The system must be tested to identify errors involving user authentication, event registration, database operations and role-based access. Limited development time may affect the amount of testing that can be performed.
+- The system must be tested to identify errors involving user authentication, event registration, database operations and role-based access. Limited development time may affect the amount of testing that can be performed.
 
 5. Group Coordination
-
-As the project involves four group members, proper communication and task distribution are important. Differences in schedules and individual progress may affect the integration of different system modules.
+- As the project involves four group members, proper communication and task distribution are important. Differences in schedules and individual progress may affect the integration of different system modules.
 
 6. Infrastructure Limitations
-
-The development and testing process may depend on the availability of suitable computers, development software and internet access. The group will use available local development tools and GitHub to manage these limitations.
+- The development and testing process may depend on the availability of suitable computers, development software and internet access. The group will use available local development tools and GitHub to manage these limitations.
 
 ## 1.6 PROJECT STAGES
 
