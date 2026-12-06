@@ -1,6 +1,6 @@
 # CampusConnect: University Event Management and Registration System
 
-##👩‍💻 Team Members
+## 👩‍💻 Team Members
 
 HUAIDAH DINA (2328508)
 
