@@ -30,15 +30,17 @@ CampusConnect will be developed using the Laravel framework with the Model-View-
 
 The primary objectives of CampusConnect are to:
 
-- **Centralized Event Information:** Providing a single platform where students can easily access information about upcoming university events and activities.
+Centralized Event Information: To provide a single platform where students can easily discover and access information about upcoming university events and activities.
 
-- **Convenient Online Registration:** Allowing students to browse available events, view event details and register for university activities online.
+Convenient Event Registration: To allow students to browse, search, filter and register for university events online, as well as manage their existing registrations.
 
-- **Efficient Event Management:** Enabling administrators to create, view, update and delete event information through an organized management system.
+Efficient Event Management: To enable administrators to create, view, update and delete event information through an organized event management system.
 
-- **Registration Monitoring:** Helping administrators view and manage student registration records to keep track of event participation.
+Registration and Attendance Monitoring: To help administrators monitor student registrations, view participant details and record attendance during university events.
 
-- **User-Friendly Platform:** Developing a simple and accessible web application that improves the overall experience of managing and participating in university events.
+Improved Registration Control: To prevent registrations from exceeding event capacity or continuing after the registration deadline through automatic registration closure.
+
+User-Friendly Experience: To provide a simple and organized web application with form validation and success or error notifications to improve the overall user experience.
 
 Features & Functionalities
 
